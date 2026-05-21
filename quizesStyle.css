@@ -1,0 +1,179 @@
+#subtitle{
+    text-align: center;
+    font-size: 60px;
+    color:  #2c2c2c;
+    
+}
+
+#trueOrFalse{
+    background-image: url(images/trueOrFalse.png);
+    background-size: 300px;
+}
+
+
+
+.game{
+    height: 300px;
+    width: 300px;
+    margin-left: 20px;
+    border: 0px;
+    transition: 300ms;
+    border-radius: 10px;
+    float: left;
+}
+
+.quiz{
+    border-radius: 20px;
+    width: 300px;
+    height: 400px;
+    transition: 5000ms;
+    position: relative;
+    opacity: 0;
+}
+#multichoice{
+    background-color: #7573b7;
+    font-size: 50px;
+}
+
+#quiz2{
+    opacity: 1;
+    background: #7573b7;
+    animation: quiz2move 1000ms forwards ;
+
+
+}
+#question2{
+    display: inline-block;
+    font-family: serif;
+    margin-top: 30px;
+    margin-left: 20px;
+    color: #2c2c2c;
+    text-align: center;
+}
+#correctAnswer2{
+    font-family: sans-serif;
+    position: absolute;
+    top: 100px;
+    left: 120px;
+    color: #c2c2c2;
+    
+    
+}
+.choices{
+    width: 350px;
+    height: 30px;
+    position: absolute;
+    left: 25px;
+    border: 0;
+    font-size: 20px;
+    border-radius: 20px;
+}
+#firstChoice{
+    bottom: 10px;
+}
+#secondChoice{
+    bottom: 50px;
+}
+#thirdChoice{
+    bottom: 90px;
+}
+#fourthChoice{
+    bottom: 130px;
+}
+
+
+
+
+
+
+
+#quiz1{
+    background-image: linear-gradient(to right, rgb(65, 151, 65) 50%, rgb(235, 101, 123) 50%) ;
+    animation: quiz1move 1000ms forwards ;
+
+
+}
+#trueOrFalse:hover{
+    background-size: 350px;
+
+}
+#question{
+    display: inline-block;
+    font-family: serif;
+    margin-top: 50px;
+    margin-left: 20px;
+    color: #2c2c2c;
+}
+#correctAnswer{
+    font-family: sans-serif;
+    position: absolute;
+    bottom: 50px;
+    left: 120px;
+    color: #2c2c2c;
+    
+
+}
+
+
+.choicebtn{
+    border: 0;
+    font-size: 30px;
+    background-color: transparent;
+    position: absolute;
+    
+    bottom: 80px;
+    
+}
+.choicebtn img{
+    height: 50px;
+}
+
+#rightbtn{
+    left: 100px;
+    
+}
+#rightbtn img{
+    height: 55px;
+}
+#wrongbtn{
+    right: 100px;
+}
+
+
+@keyframes quiz1move{
+    0%{
+        width: 300px;
+        height: 400px;
+        left: 0;
+        opacity: 0;
+    }
+    100%{
+        width: 400px;
+        height: 300px;
+        left: 450px;
+        opacity: 1;
+        
+    }
+
+
+
+}
+
+@keyframes quiz2move{
+    0%{
+        width: 300px;
+        height: 400px;
+        left: 300px;
+        opacity: 0;
+    }
+    100%{
+        width: 400px;
+        height: 300px;
+        left: 450px;
+        opacity: 1;
+        
+    }
+
+
+
+}

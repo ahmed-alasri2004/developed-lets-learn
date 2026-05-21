@@ -1,0 +1,161 @@
+*{
+    font-family: serif;
+}
+
+#second{
+
+    width: 300px;
+    height: 400px;
+    position: absolute;
+    z-index: 2;
+    border: 2px solid #7573b7;
+    left: 523px;
+    top: 148px;
+    opacity: 0;
+    transition: 500ms;
+    animation:second 1000ms forwards;
+}
+#first{
+    opacity: 0;
+    width: 300px;
+    height: 400px;
+    position: absolute;
+    z-index: 1;
+    border: 2px solid #7573b7;
+    left: 523px;
+    top: 148px;
+    animation:first 1000ms forwards;
+}
+@keyframes first {
+    from{ opacity: 0;
+        left: 523px;
+        top: 148px;
+    }
+    to{
+        opacity: 1;
+        left: 505px;
+        top: 165px;
+    }
+    
+}
+@keyframes second{
+    from{
+        opacity: 0;
+        left: 523px;
+        top: 148px;
+    }
+    to{
+        opacity: 1;
+        left: 515px;
+        top: 155px;
+    }
+}
+
+
+
+
+form{z-index: 3;
+    width: 300px;
+    height: 400px;
+    margin: auto;
+    background-color: #2c2c2c;
+    color: #ffffff;
+    position: relative;
+}
+form input, form select , form label{
+    position: absolute;
+}
+form label , form p {
+    color: #ffffff;
+}
+#submit{
+    bottom: 10px ;
+    left: 120px;
+    height: 30px;
+    font-family: serif;
+    width: 80px;
+    font-size: 18px;
+    border-radius: 20px;
+    background-color: #7573b7;
+    border: 1px solid #ffffff;
+    transition: 300ms;
+}
+#submit:hover{
+    border: 1px solid #7573b7;
+    background-color: #2c2c2c;
+    color: #7573b7;
+
+}
+#secondLanguage{
+    bottom: 50px;
+    left:160px;
+
+
+}
+label[for="secondLanguage"]{
+    bottom:55px ;
+    left: 10px;
+}
+#motherLanguage{
+    bottom: 90px;
+    left:160px;
+
+
+}
+label[for="motherLanguage"]{
+    bottom:95px ;
+    left: 10px;
+}
+#female{
+    bottom:130px;
+    right: 20px;
+}
+#femaleLabel{
+    position: absolute;
+    bottom:130px;
+    right: 50px;
+}
+#male{
+    bottom: 130px ;
+    left: 100px;
+}
+#maleLabel{
+    position: absolute;
+    bottom: 130px;
+    left: 50px;
+}
+#genderLabel{
+    top: 200px;
+
+    left: 110px;
+    font-size: 25px;
+
+}
+#password{
+    top: 150px;
+    left: 50px;
+}
+label[for="password"]{
+    top: 110px;
+    left: 100px;
+    font-size: 25px;
+}
+#email{
+    top: 80px;
+    left: 50px;
+}
+label[for="email"]{
+    top: 40px;
+    left: 110px;
+    font-size: 25px;
+}
+@keyframes pop {
+    form{
+        opacity: 0;
+
+    }
+    to{
+        opacity: 1;
+    }
+    
+}

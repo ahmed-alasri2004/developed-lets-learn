@@ -1,0 +1,104 @@
+*{
+    margin: 0;
+    color: black ;
+    text-decoration: none;
+    font-family: cursive;
+}
+header{
+    width: 100%;
+    height: 150px;
+    background-color: #e0e0e0;
+    position: relative;
+}
+
+#title{
+    display: inline-block;
+    font-size: 60px;
+    position: relative;
+    left: 90px;
+    bottom: -20px;
+    font-family: cursive;
+    color: #2c2c2c;
+}
+#pages{
+    position: absolute;
+    right: 100px;
+    bottom: 70px;
+}
+#pages li{
+    display: inline;
+    list-style: none;
+    margin-right: 30px;
+    padding: 5px 10px;
+    border-radius: 10px;
+
+    transition: 500ms;
+    
+}
+#pages li:hover {
+    background-image: none;
+}
+#pages li:hover > a{
+    font-size: 30px ;
+    color: #7573b7;
+}
+#pages li a{
+    color: #2c2c2c;
+    transition: 500ms;
+}
+
+main{
+    background-color: #e0e0e0;
+    min-height: 500px;}
+footer{
+    width: 100%;
+    height: 150px;
+    background-color: #e0e0e0;
+    position: relative;
+
+}
+
+
+
+footer{
+    width: 100%;
+    height: 100px;
+    background-image: url(Images/background.jpg);
+    position: relative;
+    
+
+}
+
+.logo{
+    height: 50px;
+    transition: 300ms;
+}
+.logo:hover{
+    
+    height: 60px;
+}
+footer p{
+    margin-top: 5px;
+    color: #7573b7;
+    border-radius: 20px;
+}
+.insta{
+    position: absolute;
+    top: 20px;
+    left: 50px;
+}
+.facebook{
+    position: absolute;
+    top: 20px;
+    left: 150px;
+}
+.gmail{
+    position: absolute;
+    top: 20px;
+    left: 250px;
+}
+.copy{
+    position: absolute;
+    bottom: 5px;
+    right: 5px;
+}

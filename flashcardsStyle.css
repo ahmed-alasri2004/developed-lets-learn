@@ -1,0 +1,112 @@
+*{
+    perspective: 1000px;
+}
+
+main{
+    height: 600px;
+    position: relative;
+}
+
+main h1{
+    display: inline-block;
+    position: relative;
+    margin-left: 500px;
+    margin-top: 50px;
+    margin-bottom: 70px;
+    font-size: 50px;
+    color: #2c2c2c;
+    
+}
+.move{
+    height: 50px;
+    width: 50px;
+    font-size: 30px;
+    border: 1px solid;
+    border-radius: 50%;
+    background-color: #ffffff;
+    position: absolute;
+    top: 90px;
+    z-index: 30;
+    transition: 300ms;
+}
+.move:hover{
+    background-color: #2c2c2c;
+    color: #ffffff;
+    border:0;
+
+}
+#previous{
+    left: 50px;
+    
+}
+#next{
+    right: 50px;
+}
+#flashcards{
+    height: 250px;
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+
+
+}
+.flashcard{
+    
+    position: absolute;
+    width: 300px;
+    height: 200px;
+    top: 5px;
+    z-index: 3;
+    transition: 1000ms;
+}
+.face{
+    text-align: center;
+    width: 100%;
+    height: 100%;
+    background-color: #2c2c2c;
+    backface-visibility: hidden;
+    transition: 2000ms;
+    position: absolute;
+    border-radius: 20px;
+}
+.face h2{
+    display: inline-block;
+    margin: 30px;
+    color: #7573b7;
+}
+.face p{
+    color: #7573b7;
+}
+#front h6{
+    color: #ffffff;
+    display: inline-block;
+    margin-top: 50px;
+}
+.next{
+    background-color: #7573b7;
+    
+}
+.next h2{
+    color: #2c2c2c;
+}
+.next p{
+    color: #2c2c2c;
+}
+
+.flashcard:hover #front{
+    transform: rotateX(180deg);
+}
+#back{
+    transform: rotateX(-180deg);
+}
+.flashcard:hover #back{
+    transform: rotateX(0deg);
+
+}
+
+#warn{
+    text-align: center;
+    color: aqua;
+}
+
+
